@@ -1,1 +1,1 @@
-This page complements the Main Page!
+This page complements the [Home Page| Home]!
