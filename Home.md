@@ -4,9 +4,9 @@ Below is just a bunch of sample text and links to show off all the different typ
 
 
 # Headers
-# This is an <h1> tag
-## This is an <h2> tag
-###### This is an <h6> tag
+# This is an h1 tag
+## This is an h2 tag
+###### This is an h6 tag
 
 # Text formatting
 *This text will be italic*
